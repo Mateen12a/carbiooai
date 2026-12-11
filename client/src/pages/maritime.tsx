@@ -87,7 +87,7 @@ function Nav() {
       </div>
       <div id="mobile-menu" className="nav-sheet" hidden={!open}>
         {links.map(([h, l]) => <a key={h} href={h} onClick={() => setOpen(false)}>{l}</a>)}
-        <a className="pill pill-accent" href={SIGNUP_URL} onClick={() => setOpen(false)}>Start Free: First Vessel Free</a>
+        <a className="pill pill-accent" href={SIGNUP_URL} onClick={() => setOpen(false)}>Start Your Free Trial</a>
       </div>
     </header>
   );
@@ -111,7 +111,7 @@ function Hero() {
           <motion.h1 id="hero-title" initial="hidden" animate="show" variants={rise}>Every ship, rated and verified.</motion.h1>
           <motion.p className="hero-lead" initial="hidden" animate="show" custom={1} variants={rise}>Verified IMO carbon ratings from the records your fleet already keeps. Built for captains, operators and regulators.</motion.p>
           <motion.div className="hero-actions" initial="hidden" animate="show" custom={2} variants={rise}>
-            <a className="pill pill-accent" href={SIGNUP_URL}>Start Free: First Vessel Free <span aria-hidden="true">→</span></a>
+            <a className="pill pill-accent" href={SIGNUP_URL}>Start Your Free Trial <span aria-hidden="true">→</span></a>
             <a className="pill pill-ghost" href="#contact">Book a Walkthrough</a>
           </motion.div>
         </motion.div>
